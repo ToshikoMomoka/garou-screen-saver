@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DVD Screensaver</title>
+  <style>
+    body {
+      margin: 0;
+      background: black;
+      overflow: hidden;
+      color: white;
+      font-family: sans-serif;
+    }
+    #controls {
+      position: fixed;
+      top: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(0, 0, 0, 0.5);
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+    img {
+      position: absolute;
+      width: 150px;
+      user-select: none;
+    }
+  </style>
+</head>
+<body>
+  <div id="controls">
+    Speed: <input type="range" id="speed" min="0.5" max="10" step="0.1" value="2">
+    <span id="speedValue">2.0</span>x
+  </div>
+  
+  <img id="dvd" src="dvd-logo.png" alt="DVD Logo">
+
+    <script src="dvd.js"></script>
